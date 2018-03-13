@@ -1,1 +1,1 @@
-Welcome to the hubble wiki!
+[Project Updates](https://github.com/cloudfoundry-incubator/hubble/wiki/Project-Updates)
